@@ -1,0 +1,1001 @@
+livestock_id,farm_id,animal_type,breed,age_months,health_status
+L0001,F171,Sheep,Layer,18,Healthy
+L0002,F109,Chicken,Layer,16,Recovered
+L0003,F105,Cow,Layer,69,Recovered
+L0004,F199,Cow,Broiler,57,Under Treatment
+L0005,F144,Sheep,Local,27,Under Treatment
+L0006,F142,Sheep,Layer,6,Recovered
+L0007,F166,Sheep,Layer,10,Under Treatment
+L0008,F154,Cow,Layer,21,Healthy
+L0009,F166,Sheep,Layer,58,Recovered
+L0010,F129,Cow,Jersey,28,Healthy
+L0011,F141,Cow,HF,68,Healthy
+L0012,F173,Goat,Jersey,9,Healthy
+L0013,F166,Sheep,Local,10,Recovered
+L0014,F185,Sheep,Layer,39,Recovered
+L0015,F106,Chicken,HF,58,Under Treatment
+L0016,F120,Goat,Local,62,Recovered
+L0017,F159,Cow,Jersey,61,Recovered
+L0018,F142,Chicken,Jersey,9,Under Treatment
+L0019,F191,Goat,Local,3,Under Treatment
+L0020,F125,Sheep,Layer,24,Recovered
+L0021,F125,Cow,Broiler,66,Healthy
+L0022,F199,Chicken,Local,28,Recovered
+L0023,F136,Buffalo,Layer,36,Recovered
+L0024,F115,Cow,Layer,9,Healthy
+L0025,F130,Buffalo,Broiler,14,Recovered
+L0026,F192,Buffalo,Broiler,11,Healthy
+L0027,F115,Cow,Jersey,8,Recovered
+L0028,F167,Cow,Jersey,57,Healthy
+L0029,F174,Cow,Layer,55,Under Treatment
+L0030,F189,Buffalo,Local,10,Recovered
+L0031,F150,Goat,Broiler,4,Recovered
+L0032,F138,Sheep,HF,44,Healthy
+L0033,F176,Buffalo,Local,63,Healthy
+L0034,F124,Chicken,Layer,65,Recovered
+L0035,F148,Buffalo,HF,44,Healthy
+L0036,F149,Chicken,Layer,47,Healthy
+L0037,F147,Chicken,HF,4,Healthy
+L0038,F186,Goat,Local,29,Recovered
+L0039,F148,Buffalo,Broiler,65,Recovered
+L0040,F160,Cow,Layer,30,Recovered
+L0041,F165,Buffalo,HF,63,Under Treatment
+L0042,F102,Chicken,Jersey,6,Healthy
+L0043,F166,Chicken,Broiler,40,Under Treatment
+L0044,F191,Buffalo,Jersey,42,Under Treatment
+L0045,F128,Cow,Local,44,Under Treatment
+L0046,F164,Chicken,Local,69,Under Treatment
+L0047,F103,Goat,Jersey,70,Recovered
+L0048,F141,Sheep,Layer,24,Under Treatment
+L0049,F151,Buffalo,Jersey,19,Healthy
+L0050,F190,Buffalo,Local,34,Under Treatment
+L0051,F197,Goat,Broiler,15,Recovered
+L0052,F161,Goat,Broiler,64,Recovered
+L0053,F186,Sheep,HF,34,Recovered
+L0054,F189,Sheep,Layer,62,Under Treatment
+L0055,F143,Goat,Local,57,Recovered
+L0056,F126,Chicken,Layer,63,Recovered
+L0057,F195,Chicken,Local,53,Healthy
+L0058,F153,Goat,Broiler,67,Recovered
+L0059,F193,Sheep,HF,62,Under Treatment
+L0060,F179,Goat,Local,11,Healthy
+L0061,F104,Buffalo,Jersey,68,Under Treatment
+L0062,F171,Chicken,HF,59,Recovered
+L0063,F129,Cow,HF,12,Under Treatment
+L0064,F177,Cow,Layer,45,Under Treatment
+L0065,F119,Goat,Local,19,Healthy
+L0066,F181,Buffalo,HF,40,Healthy
+L0067,F166,Goat,Jersey,67,Recovered
+L0068,F181,Sheep,Layer,15,Recovered
+L0069,F141,Sheep,Local,29,Under Treatment
+L0070,F144,Chicken,Layer,52,Recovered
+L0071,F138,Sheep,Local,14,Recovered
+L0072,F126,Buffalo,Broiler,32,Under Treatment
+L0073,F165,Cow,Jersey,8,Recovered
+L0074,F158,Chicken,Layer,14,Recovered
+L0075,F132,Cow,Local,17,Recovered
+L0076,F105,Buffalo,Local,39,Recovered
+L0077,F162,Sheep,Jersey,24,Under Treatment
+L0078,F182,Chicken,Layer,22,Under Treatment
+L0079,F148,Chicken,HF,11,Healthy
+L0080,F175,Buffalo,Layer,61,Under Treatment
+L0081,F136,Sheep,Jersey,34,Under Treatment
+L0082,F119,Cow,Broiler,49,Under Treatment
+L0083,F161,Buffalo,Jersey,67,Healthy
+L0084,F162,Goat,Jersey,58,Under Treatment
+L0085,F115,Sheep,Layer,12,Recovered
+L0086,F158,Cow,Jersey,53,Under Treatment
+L0087,F100,Goat,Jersey,56,Recovered
+L0088,F108,Cow,Local,42,Recovered
+L0089,F105,Goat,HF,13,Recovered
+L0090,F181,Goat,Broiler,71,Under Treatment
+L0091,F161,Goat,Local,70,Recovered
+L0092,F116,Goat,Local,17,Under Treatment
+L0093,F102,Chicken,Local,29,Healthy
+L0094,F103,Sheep,HF,21,Under Treatment
+L0095,F174,Cow,Local,18,Recovered
+L0096,F193,Sheep,Jersey,66,Under Treatment
+L0097,F154,Chicken,Broiler,43,Recovered
+L0098,F193,Chicken,Local,18,Healthy
+L0099,F155,Cow,Broiler,26,Healthy
+L0100,F149,Chicken,Local,24,Healthy
+L0101,F135,Chicken,Jersey,38,Recovered
+L0102,F123,Goat,Layer,12,Healthy
+L0103,F143,Cow,Layer,46,Recovered
+L0104,F126,Sheep,Jersey,63,Recovered
+L0105,F104,Goat,Jersey,72,Recovered
+L0106,F174,Buffalo,HF,50,Under Treatment
+L0107,F132,Chicken,Local,47,Under Treatment
+L0108,F112,Chicken,Jersey,53,Recovered
+L0109,F175,Goat,Layer,18,Recovered
+L0110,F196,Sheep,Broiler,4,Under Treatment
+L0111,F160,Sheep,Local,48,Recovered
+L0112,F199,Buffalo,Layer,10,Recovered
+L0113,F138,Cow,Local,23,Healthy
+L0114,F193,Goat,Layer,17,Recovered
+L0115,F143,Sheep,Local,61,Under Treatment
+L0116,F111,Chicken,Layer,17,Recovered
+L0117,F145,Sheep,HF,59,Recovered
+L0118,F170,Sheep,Local,43,Recovered
+L0119,F136,Cow,Local,71,Recovered
+L0120,F153,Goat,Local,60,Under Treatment
+L0121,F160,Cow,Local,14,Recovered
+L0122,F107,Goat,Broiler,64,Recovered
+L0123,F135,Buffalo,Layer,46,Under Treatment
+L0124,F118,Cow,Local,33,Under Treatment
+L0125,F131,Chicken,Local,30,Recovered
+L0126,F121,Chicken,Layer,41,Under Treatment
+L0127,F137,Sheep,Jersey,57,Healthy
+L0128,F175,Buffalo,Local,28,Under Treatment
+L0129,F153,Goat,Local,3,Healthy
+L0130,F146,Buffalo,Local,63,Recovered
+L0131,F138,Buffalo,Layer,25,Under Treatment
+L0132,F106,Goat,HF,36,Under Treatment
+L0133,F170,Buffalo,Broiler,44,Healthy
+L0134,F177,Goat,Local,7,Under Treatment
+L0135,F154,Cow,Jersey,63,Recovered
+L0136,F117,Buffalo,Layer,23,Healthy
+L0137,F137,Goat,Local,46,Recovered
+L0138,F151,Sheep,Local,5,Recovered
+L0139,F162,Goat,Local,5,Recovered
+L0140,F133,Sheep,Broiler,37,Recovered
+L0141,F182,Buffalo,Layer,29,Healthy
+L0142,F105,Sheep,HF,31,Under Treatment
+L0143,F170,Goat,Broiler,12,Under Treatment
+L0144,F150,Buffalo,Jersey,16,Recovered
+L0145,F153,Chicken,Jersey,13,Healthy
+L0146,F106,Sheep,Local,39,Recovered
+L0147,F166,Buffalo,Local,48,Healthy
+L0148,F134,Sheep,HF,70,Under Treatment
+L0149,F160,Sheep,Local,18,Under Treatment
+L0150,F158,Cow,HF,34,Recovered
+L0151,F122,Sheep,Local,38,Under Treatment
+L0152,F183,Cow,HF,51,Recovered
+L0153,F134,Cow,Broiler,12,Healthy
+L0154,F154,Goat,Broiler,55,Under Treatment
+L0155,F114,Goat,Layer,66,Recovered
+L0156,F192,Sheep,Jersey,63,Recovered
+L0157,F134,Sheep,HF,13,Recovered
+L0158,F146,Buffalo,HF,45,Recovered
+L0159,F147,Goat,Local,20,Healthy
+L0160,F143,Cow,Local,63,Recovered
+L0161,F120,Sheep,Local,24,Healthy
+L0162,F187,Sheep,HF,28,Healthy
+L0163,F169,Chicken,Broiler,24,Recovered
+L0164,F155,Chicken,Local,68,Under Treatment
+L0165,F181,Chicken,Local,34,Healthy
+L0166,F122,Sheep,Jersey,39,Healthy
+L0167,F182,Buffalo,Broiler,62,Recovered
+L0168,F185,Sheep,HF,57,Under Treatment
+L0169,F148,Cow,Local,68,Under Treatment
+L0170,F120,Chicken,Broiler,68,Healthy
+L0171,F174,Sheep,Local,42,Under Treatment
+L0172,F140,Buffalo,HF,20,Recovered
+L0173,F199,Sheep,Local,64,Under Treatment
+L0174,F146,Cow,Local,43,Healthy
+L0175,F115,Buffalo,Jersey,9,Healthy
+L0176,F155,Chicken,Broiler,44,Under Treatment
+L0177,F115,Goat,Jersey,59,Recovered
+L0178,F100,Buffalo,HF,48,Healthy
+L0179,F101,Sheep,Local,21,Healthy
+L0180,F145,Cow,Layer,64,Recovered
+L0181,F170,Goat,Local,19,Healthy
+L0182,F176,Goat,Broiler,57,Healthy
+L0183,F130,Chicken,HF,67,Under Treatment
+L0184,F190,Cow,Layer,15,Healthy
+L0185,F153,Cow,Jersey,62,Under Treatment
+L0186,F182,Sheep,Broiler,25,Recovered
+L0187,F158,Cow,HF,43,Under Treatment
+L0188,F166,Sheep,Layer,66,Under Treatment
+L0189,F109,Sheep,Jersey,57,Under Treatment
+L0190,F193,Goat,Layer,60,Healthy
+L0191,F157,Cow,Jersey,3,Under Treatment
+L0192,F138,Chicken,Layer,5,Healthy
+L0193,F179,Goat,Layer,17,Under Treatment
+L0194,F173,Cow,HF,7,Recovered
+L0195,F122,Goat,Broiler,12,Healthy
+L0196,F124,Buffalo,Jersey,12,Under Treatment
+L0197,F165,Buffalo,Jersey,2,Recovered
+L0198,F153,Cow,Layer,9,Healthy
+L0199,F102,Chicken,Layer,62,Recovered
+L0200,F159,Cow,Layer,71,Under Treatment
+L0201,F198,Chicken,HF,44,Healthy
+L0202,F149,Cow,Local,43,Under Treatment
+L0203,F144,Buffalo,HF,45,Under Treatment
+L0204,F111,Goat,Broiler,8,Healthy
+L0205,F148,Chicken,Jersey,33,Under Treatment
+L0206,F154,Buffalo,Layer,5,Healthy
+L0207,F166,Cow,Jersey,45,Recovered
+L0208,F101,Goat,Local,49,Healthy
+L0209,F168,Sheep,Jersey,19,Under Treatment
+L0210,F121,Cow,Broiler,70,Healthy
+L0211,F183,Chicken,HF,13,Recovered
+L0212,F176,Chicken,Jersey,45,Recovered
+L0213,F106,Buffalo,Layer,11,Under Treatment
+L0214,F104,Sheep,Layer,4,Under Treatment
+L0215,F161,Cow,Jersey,24,Under Treatment
+L0216,F114,Sheep,Local,48,Under Treatment
+L0217,F115,Buffalo,Local,17,Under Treatment
+L0218,F197,Buffalo,Broiler,39,Recovered
+L0219,F114,Sheep,Broiler,17,Under Treatment
+L0220,F185,Cow,Jersey,21,Recovered
+L0221,F114,Chicken,Layer,24,Healthy
+L0222,F182,Buffalo,Jersey,5,Under Treatment
+L0223,F199,Chicken,Local,59,Healthy
+L0224,F161,Sheep,Broiler,53,Under Treatment
+L0225,F122,Goat,Local,42,Under Treatment
+L0226,F181,Buffalo,HF,10,Under Treatment
+L0227,F115,Goat,Broiler,31,Recovered
+L0228,F132,Sheep,Layer,30,Recovered
+L0229,F102,Cow,Broiler,3,Recovered
+L0230,F164,Buffalo,Layer,16,Healthy
+L0231,F176,Cow,Layer,72,Under Treatment
+L0232,F182,Chicken,Local,69,Under Treatment
+L0233,F131,Goat,Jersey,28,Under Treatment
+L0234,F182,Cow,Layer,52,Recovered
+L0235,F168,Chicken,Local,17,Recovered
+L0236,F100,Buffalo,HF,35,Recovered
+L0237,F123,Sheep,HF,70,Healthy
+L0238,F132,Cow,Jersey,67,Healthy
+L0239,F148,Cow,Broiler,62,Under Treatment
+L0240,F187,Sheep,Broiler,26,Recovered
+L0241,F108,Goat,Layer,47,Recovered
+L0242,F173,Goat,Layer,13,Recovered
+L0243,F103,Chicken,Layer,55,Healthy
+L0244,F162,Goat,Broiler,51,Recovered
+L0245,F130,Cow,Broiler,52,Healthy
+L0246,F172,Cow,Broiler,37,Recovered
+L0247,F138,Goat,Layer,28,Healthy
+L0248,F101,Sheep,Layer,13,Under Treatment
+L0249,F144,Sheep,Jersey,11,Under Treatment
+L0250,F115,Sheep,Jersey,11,Under Treatment
+L0251,F190,Chicken,Layer,51,Recovered
+L0252,F179,Chicken,Broiler,10,Recovered
+L0253,F127,Chicken,Broiler,72,Healthy
+L0254,F148,Cow,Layer,40,Under Treatment
+L0255,F187,Sheep,HF,62,Recovered
+L0256,F170,Cow,Layer,40,Healthy
+L0257,F104,Buffalo,HF,22,Recovered
+L0258,F168,Buffalo,HF,41,Recovered
+L0259,F178,Cow,Local,47,Under Treatment
+L0260,F147,Buffalo,Jersey,6,Healthy
+L0261,F107,Chicken,Broiler,28,Recovered
+L0262,F192,Sheep,Layer,71,Under Treatment
+L0263,F132,Buffalo,Jersey,25,Healthy
+L0264,F135,Buffalo,Local,58,Under Treatment
+L0265,F163,Chicken,Jersey,10,Healthy
+L0266,F130,Goat,HF,19,Recovered
+L0267,F144,Sheep,Jersey,50,Healthy
+L0268,F163,Chicken,Jersey,62,Recovered
+L0269,F157,Buffalo,Local,31,Healthy
+L0270,F178,Cow,Layer,70,Under Treatment
+L0271,F124,Goat,HF,19,Healthy
+L0272,F169,Buffalo,Layer,41,Recovered
+L0273,F100,Sheep,Local,35,Healthy
+L0274,F134,Cow,Jersey,67,Recovered
+L0275,F141,Goat,Broiler,8,Healthy
+L0276,F188,Buffalo,Broiler,45,Healthy
+L0277,F171,Buffalo,HF,53,Under Treatment
+L0278,F180,Cow,Broiler,3,Recovered
+L0279,F170,Cow,HF,29,Under Treatment
+L0280,F145,Chicken,HF,32,Under Treatment
+L0281,F182,Sheep,HF,30,Recovered
+L0282,F175,Buffalo,Jersey,45,Recovered
+L0283,F112,Sheep,HF,56,Healthy
+L0284,F199,Goat,Local,21,Under Treatment
+L0285,F184,Sheep,HF,13,Recovered
+L0286,F106,Chicken,Broiler,3,Recovered
+L0287,F195,Sheep,HF,55,Healthy
+L0288,F174,Cow,HF,22,Under Treatment
+L0289,F184,Goat,Local,36,Recovered
+L0290,F111,Chicken,Jersey,64,Healthy
+L0291,F151,Cow,Broiler,66,Under Treatment
+L0292,F140,Cow,HF,30,Healthy
+L0293,F171,Goat,Broiler,11,Under Treatment
+L0294,F177,Cow,Local,11,Healthy
+L0295,F166,Chicken,Local,49,Recovered
+L0296,F127,Cow,Broiler,61,Healthy
+L0297,F171,Chicken,Jersey,50,Healthy
+L0298,F156,Goat,Layer,36,Healthy
+L0299,F164,Buffalo,HF,11,Recovered
+L0300,F137,Goat,Layer,15,Under Treatment
+L0301,F117,Goat,Jersey,32,Under Treatment
+L0302,F180,Sheep,HF,52,Healthy
+L0303,F196,Chicken,Jersey,21,Under Treatment
+L0304,F194,Goat,Local,35,Under Treatment
+L0305,F158,Sheep,Local,40,Recovered
+L0306,F139,Goat,Layer,44,Under Treatment
+L0307,F104,Chicken,Jersey,10,Under Treatment
+L0308,F114,Chicken,Broiler,57,Recovered
+L0309,F193,Cow,Jersey,72,Under Treatment
+L0310,F187,Cow,Broiler,4,Under Treatment
+L0311,F131,Buffalo,Layer,2,Healthy
+L0312,F194,Chicken,Layer,61,Under Treatment
+L0313,F160,Buffalo,Broiler,62,Recovered
+L0314,F108,Buffalo,Layer,6,Recovered
+L0315,F168,Cow,Jersey,49,Under Treatment
+L0316,F149,Sheep,Layer,7,Recovered
+L0317,F149,Goat,Local,71,Healthy
+L0318,F136,Buffalo,Jersey,27,Recovered
+L0319,F113,Chicken,HF,7,Recovered
+L0320,F135,Cow,Broiler,53,Under Treatment
+L0321,F175,Sheep,Broiler,7,Recovered
+L0322,F114,Sheep,Layer,26,Healthy
+L0323,F118,Cow,Layer,38,Recovered
+L0324,F127,Chicken,Layer,22,Under Treatment
+L0325,F175,Chicken,Layer,16,Recovered
+L0326,F163,Sheep,Jersey,14,Healthy
+L0327,F112,Goat,HF,58,Recovered
+L0328,F186,Chicken,Broiler,50,Recovered
+L0329,F184,Chicken,Layer,61,Under Treatment
+L0330,F155,Buffalo,HF,12,Healthy
+L0331,F170,Goat,Local,64,Recovered
+L0332,F127,Sheep,Jersey,34,Under Treatment
+L0333,F123,Cow,Jersey,35,Under Treatment
+L0334,F140,Chicken,HF,26,Recovered
+L0335,F190,Cow,Broiler,34,Under Treatment
+L0336,F153,Sheep,Local,45,Healthy
+L0337,F110,Buffalo,HF,59,Recovered
+L0338,F114,Goat,HF,69,Recovered
+L0339,F133,Sheep,HF,20,Recovered
+L0340,F114,Cow,Jersey,44,Under Treatment
+L0341,F184,Cow,Broiler,62,Recovered
+L0342,F114,Cow,HF,26,Healthy
+L0343,F127,Buffalo,Layer,39,Recovered
+L0344,F163,Sheep,Jersey,33,Under Treatment
+L0345,F104,Buffalo,Layer,61,Healthy
+L0346,F121,Chicken,Jersey,22,Recovered
+L0347,F103,Goat,Local,37,Recovered
+L0348,F141,Chicken,HF,63,Healthy
+L0349,F134,Chicken,Layer,51,Under Treatment
+L0350,F144,Buffalo,Layer,24,Healthy
+L0351,F169,Buffalo,HF,20,Under Treatment
+L0352,F191,Goat,Broiler,44,Under Treatment
+L0353,F121,Cow,Jersey,66,Recovered
+L0354,F171,Sheep,Jersey,61,Recovered
+L0355,F141,Sheep,HF,15,Under Treatment
+L0356,F126,Goat,Jersey,25,Under Treatment
+L0357,F126,Cow,Broiler,10,Healthy
+L0358,F120,Cow,Broiler,36,Recovered
+L0359,F183,Cow,HF,71,Healthy
+L0360,F139,Cow,Broiler,46,Healthy
+L0361,F160,Buffalo,Jersey,50,Recovered
+L0362,F163,Cow,Local,68,Recovered
+L0363,F129,Cow,Broiler,43,Under Treatment
+L0364,F198,Cow,Broiler,2,Under Treatment
+L0365,F154,Cow,Broiler,31,Healthy
+L0366,F130,Cow,Broiler,68,Recovered
+L0367,F174,Cow,Broiler,66,Recovered
+L0368,F169,Chicken,Jersey,64,Recovered
+L0369,F172,Cow,Layer,46,Under Treatment
+L0370,F172,Buffalo,Local,48,Healthy
+L0371,F180,Cow,Local,7,Under Treatment
+L0372,F154,Sheep,Layer,71,Recovered
+L0373,F138,Cow,Local,16,Healthy
+L0374,F182,Chicken,Local,19,Under Treatment
+L0375,F198,Buffalo,Jersey,55,Under Treatment
+L0376,F167,Cow,HF,53,Under Treatment
+L0377,F180,Cow,Broiler,28,Under Treatment
+L0378,F106,Sheep,HF,45,Healthy
+L0379,F136,Buffalo,Jersey,42,Recovered
+L0380,F143,Buffalo,Broiler,36,Recovered
+L0381,F165,Cow,Broiler,27,Recovered
+L0382,F164,Buffalo,Local,40,Healthy
+L0383,F148,Cow,HF,64,Under Treatment
+L0384,F137,Cow,Jersey,8,Healthy
+L0385,F147,Buffalo,Local,3,Under Treatment
+L0386,F106,Goat,Local,22,Under Treatment
+L0387,F113,Buffalo,Broiler,39,Recovered
+L0388,F187,Sheep,Layer,21,Healthy
+L0389,F125,Sheep,Local,51,Under Treatment
+L0390,F165,Buffalo,Local,58,Healthy
+L0391,F159,Goat,Jersey,33,Healthy
+L0392,F196,Chicken,Local,33,Healthy
+L0393,F131,Buffalo,Layer,16,Under Treatment
+L0394,F181,Buffalo,Local,25,Healthy
+L0395,F150,Goat,Layer,57,Healthy
+L0396,F187,Chicken,Broiler,24,Under Treatment
+L0397,F178,Chicken,Jersey,37,Healthy
+L0398,F144,Cow,Jersey,62,Under Treatment
+L0399,F141,Goat,Layer,69,Under Treatment
+L0400,F171,Goat,Broiler,50,Recovered
+L0401,F173,Goat,Layer,64,Under Treatment
+L0402,F108,Sheep,HF,11,Recovered
+L0403,F115,Sheep,Local,56,Healthy
+L0404,F112,Goat,HF,25,Healthy
+L0405,F193,Buffalo,Layer,41,Recovered
+L0406,F184,Buffalo,HF,2,Under Treatment
+L0407,F192,Chicken,Broiler,50,Healthy
+L0408,F183,Sheep,HF,15,Healthy
+L0409,F199,Cow,Local,29,Under Treatment
+L0410,F161,Goat,Local,57,Healthy
+L0411,F186,Goat,Jersey,29,Under Treatment
+L0412,F140,Cow,Broiler,16,Under Treatment
+L0413,F107,Cow,Broiler,22,Under Treatment
+L0414,F159,Chicken,Broiler,12,Recovered
+L0415,F108,Chicken,Layer,38,Under Treatment
+L0416,F147,Sheep,Local,35,Healthy
+L0417,F127,Goat,Broiler,64,Under Treatment
+L0418,F156,Sheep,Broiler,47,Recovered
+L0419,F149,Sheep,HF,36,Recovered
+L0420,F143,Cow,Local,34,Healthy
+L0421,F134,Sheep,HF,53,Healthy
+L0422,F174,Buffalo,Local,65,Recovered
+L0423,F107,Sheep,Local,22,Under Treatment
+L0424,F193,Buffalo,Broiler,13,Under Treatment
+L0425,F111,Cow,HF,27,Under Treatment
+L0426,F122,Goat,Layer,45,Under Treatment
+L0427,F162,Buffalo,HF,13,Under Treatment
+L0428,F190,Cow,HF,61,Healthy
+L0429,F121,Buffalo,Layer,30,Recovered
+L0430,F114,Goat,HF,22,Under Treatment
+L0431,F192,Cow,HF,59,Under Treatment
+L0432,F120,Buffalo,HF,6,Under Treatment
+L0433,F101,Sheep,HF,55,Healthy
+L0434,F151,Goat,Local,32,Under Treatment
+L0435,F129,Sheep,Layer,21,Healthy
+L0436,F146,Goat,HF,43,Healthy
+L0437,F160,Buffalo,Local,26,Recovered
+L0438,F140,Goat,Jersey,61,Healthy
+L0439,F108,Cow,Layer,33,Under Treatment
+L0440,F107,Chicken,Local,58,Healthy
+L0441,F117,Chicken,Layer,67,Healthy
+L0442,F140,Chicken,Jersey,36,Healthy
+L0443,F127,Sheep,Jersey,47,Under Treatment
+L0444,F152,Buffalo,Jersey,45,Recovered
+L0445,F177,Buffalo,Jersey,66,Healthy
+L0446,F150,Sheep,HF,34,Recovered
+L0447,F120,Chicken,HF,30,Under Treatment
+L0448,F139,Sheep,Layer,56,Under Treatment
+L0449,F137,Sheep,HF,60,Recovered
+L0450,F114,Cow,Jersey,27,Healthy
+L0451,F131,Goat,HF,12,Recovered
+L0452,F197,Sheep,Local,18,Under Treatment
+L0453,F187,Chicken,Broiler,64,Under Treatment
+L0454,F117,Cow,Local,49,Recovered
+L0455,F120,Goat,Local,19,Healthy
+L0456,F163,Buffalo,Layer,26,Recovered
+L0457,F168,Goat,HF,28,Under Treatment
+L0458,F190,Chicken,Jersey,57,Recovered
+L0459,F131,Sheep,Jersey,45,Recovered
+L0460,F158,Buffalo,HF,16,Recovered
+L0461,F158,Goat,Broiler,31,Healthy
+L0462,F194,Buffalo,Jersey,33,Recovered
+L0463,F192,Cow,Local,44,Under Treatment
+L0464,F114,Buffalo,Jersey,40,Recovered
+L0465,F129,Sheep,HF,51,Under Treatment
+L0466,F135,Goat,HF,62,Under Treatment
+L0467,F159,Chicken,HF,57,Recovered
+L0468,F109,Sheep,Layer,39,Healthy
+L0469,F121,Sheep,HF,67,Healthy
+L0470,F106,Sheep,Broiler,3,Healthy
+L0471,F178,Sheep,HF,36,Under Treatment
+L0472,F198,Buffalo,Broiler,52,Recovered
+L0473,F187,Chicken,Local,72,Under Treatment
+L0474,F109,Chicken,Local,64,Under Treatment
+L0475,F123,Sheep,Broiler,39,Under Treatment
+L0476,F142,Goat,Layer,10,Under Treatment
+L0477,F198,Cow,Broiler,46,Under Treatment
+L0478,F115,Buffalo,HF,45,Under Treatment
+L0479,F169,Sheep,Local,28,Healthy
+L0480,F155,Chicken,Jersey,63,Recovered
+L0481,F111,Chicken,Broiler,69,Under Treatment
+L0482,F187,Chicken,Jersey,42,Recovered
+L0483,F152,Buffalo,Jersey,39,Under Treatment
+L0484,F111,Buffalo,HF,33,Healthy
+L0485,F165,Chicken,Local,64,Healthy
+L0486,F184,Goat,Layer,52,Under Treatment
+L0487,F130,Cow,Layer,51,Healthy
+L0488,F135,Buffalo,HF,26,Under Treatment
+L0489,F170,Chicken,Jersey,69,Healthy
+L0490,F193,Chicken,Local,63,Under Treatment
+L0491,F144,Sheep,Broiler,36,Under Treatment
+L0492,F164,Buffalo,Jersey,10,Recovered
+L0493,F142,Chicken,HF,2,Under Treatment
+L0494,F182,Chicken,Jersey,33,Recovered
+L0495,F147,Sheep,Jersey,44,Under Treatment
+L0496,F160,Buffalo,Jersey,22,Healthy
+L0497,F159,Goat,Broiler,48,Recovered
+L0498,F167,Chicken,Jersey,63,Healthy
+L0499,F135,Cow,Jersey,56,Recovered
+L0500,F195,Chicken,Jersey,5,Under Treatment
+L0501,F119,Goat,HF,26,Recovered
+L0502,F174,Cow,Broiler,10,Under Treatment
+L0503,F102,Chicken,Local,20,Under Treatment
+L0504,F189,Buffalo,Local,42,Healthy
+L0505,F188,Cow,Layer,35,Under Treatment
+L0506,F173,Buffalo,Layer,52,Healthy
+L0507,F177,Buffalo,Broiler,23,Under Treatment
+L0508,F186,Cow,Local,3,Recovered
+L0509,F154,Goat,Jersey,71,Healthy
+L0510,F153,Buffalo,Broiler,24,Recovered
+L0511,F171,Sheep,Jersey,62,Recovered
+L0512,F193,Cow,Jersey,39,Healthy
+L0513,F184,Goat,Broiler,65,Under Treatment
+L0514,F117,Buffalo,Jersey,47,Under Treatment
+L0515,F199,Buffalo,HF,57,Under Treatment
+L0516,F165,Buffalo,Local,56,Healthy
+L0517,F103,Sheep,Jersey,52,Healthy
+L0518,F107,Chicken,Layer,21,Healthy
+L0519,F180,Chicken,Local,55,Healthy
+L0520,F176,Goat,Broiler,51,Under Treatment
+L0521,F111,Goat,Broiler,46,Recovered
+L0522,F156,Goat,Jersey,41,Under Treatment
+L0523,F197,Chicken,Broiler,12,Under Treatment
+L0524,F131,Goat,Broiler,41,Healthy
+L0525,F197,Goat,HF,9,Recovered
+L0526,F166,Cow,Local,7,Under Treatment
+L0527,F117,Buffalo,Local,24,Under Treatment
+L0528,F142,Goat,HF,21,Under Treatment
+L0529,F184,Goat,Broiler,32,Healthy
+L0530,F150,Goat,HF,47,Recovered
+L0531,F116,Goat,Jersey,2,Under Treatment
+L0532,F105,Goat,Local,40,Healthy
+L0533,F112,Sheep,HF,70,Healthy
+L0534,F116,Sheep,Layer,27,Recovered
+L0535,F166,Buffalo,Layer,70,Recovered
+L0536,F136,Sheep,Jersey,48,Under Treatment
+L0537,F148,Buffalo,Jersey,10,Recovered
+L0538,F168,Chicken,Layer,56,Recovered
+L0539,F186,Cow,Local,65,Healthy
+L0540,F104,Sheep,Layer,7,Recovered
+L0541,F110,Sheep,Layer,49,Healthy
+L0542,F160,Goat,HF,60,Under Treatment
+L0543,F113,Buffalo,Broiler,15,Under Treatment
+L0544,F158,Chicken,Jersey,62,Under Treatment
+L0545,F138,Goat,Local,23,Recovered
+L0546,F133,Buffalo,Broiler,7,Recovered
+L0547,F144,Goat,Local,28,Recovered
+L0548,F102,Cow,Local,65,Under Treatment
+L0549,F104,Sheep,HF,51,Under Treatment
+L0550,F182,Chicken,Layer,12,Healthy
+L0551,F155,Goat,Local,68,Healthy
+L0552,F130,Sheep,Broiler,52,Healthy
+L0553,F183,Cow,Broiler,20,Under Treatment
+L0554,F185,Goat,Layer,37,Healthy
+L0555,F128,Buffalo,Broiler,37,Under Treatment
+L0556,F174,Cow,HF,61,Recovered
+L0557,F167,Cow,Layer,62,Recovered
+L0558,F108,Sheep,Broiler,15,Recovered
+L0559,F128,Sheep,Layer,58,Under Treatment
+L0560,F136,Sheep,Local,55,Under Treatment
+L0561,F164,Sheep,Layer,18,Recovered
+L0562,F115,Chicken,HF,68,Recovered
+L0563,F188,Cow,Local,6,Under Treatment
+L0564,F109,Cow,Local,44,Healthy
+L0565,F183,Chicken,Jersey,27,Healthy
+L0566,F194,Cow,Broiler,56,Healthy
+L0567,F151,Buffalo,HF,42,Under Treatment
+L0568,F101,Goat,HF,4,Healthy
+L0569,F111,Buffalo,Local,14,Recovered
+L0570,F163,Buffalo,Layer,31,Healthy
+L0571,F101,Goat,Layer,40,Recovered
+L0572,F138,Buffalo,Layer,33,Recovered
+L0573,F139,Chicken,Layer,7,Under Treatment
+L0574,F102,Sheep,HF,19,Under Treatment
+L0575,F131,Goat,Local,60,Under Treatment
+L0576,F164,Goat,Jersey,32,Under Treatment
+L0577,F172,Buffalo,Layer,29,Healthy
+L0578,F178,Cow,Layer,34,Recovered
+L0579,F117,Goat,Jersey,41,Recovered
+L0580,F113,Sheep,HF,55,Under Treatment
+L0581,F192,Cow,Local,29,Recovered
+L0582,F111,Chicken,Layer,27,Healthy
+L0583,F143,Cow,Jersey,24,Healthy
+L0584,F101,Goat,Local,67,Recovered
+L0585,F170,Cow,Layer,30,Under Treatment
+L0586,F135,Chicken,Layer,66,Under Treatment
+L0587,F170,Sheep,HF,36,Healthy
+L0588,F163,Sheep,HF,33,Under Treatment
+L0589,F194,Cow,Local,30,Under Treatment
+L0590,F172,Buffalo,Local,7,Under Treatment
+L0591,F165,Buffalo,HF,5,Healthy
+L0592,F187,Sheep,Local,53,Under Treatment
+L0593,F160,Cow,Layer,25,Recovered
+L0594,F164,Cow,Layer,32,Healthy
+L0595,F160,Buffalo,Local,52,Healthy
+L0596,F178,Cow,Jersey,67,Under Treatment
+L0597,F180,Sheep,HF,61,Healthy
+L0598,F122,Buffalo,Jersey,10,Recovered
+L0599,F125,Sheep,Broiler,18,Recovered
+L0600,F164,Goat,Broiler,57,Recovered
+L0601,F117,Cow,HF,40,Recovered
+L0602,F192,Cow,HF,30,Healthy
+L0603,F110,Cow,Layer,54,Recovered
+L0604,F125,Goat,Local,66,Healthy
+L0605,F123,Cow,Jersey,59,Recovered
+L0606,F155,Buffalo,Layer,25,Under Treatment
+L0607,F132,Cow,HF,23,Under Treatment
+L0608,F182,Goat,HF,15,Recovered
+L0609,F129,Cow,Broiler,67,Recovered
+L0610,F140,Buffalo,Jersey,72,Recovered
+L0611,F151,Cow,Jersey,34,Recovered
+L0612,F116,Goat,Layer,52,Healthy
+L0613,F105,Sheep,Broiler,70,Recovered
+L0614,F138,Sheep,Jersey,57,Recovered
+L0615,F185,Cow,HF,27,Recovered
+L0616,F183,Cow,Layer,26,Healthy
+L0617,F179,Goat,Local,70,Healthy
+L0618,F196,Goat,Layer,25,Under Treatment
+L0619,F184,Cow,Jersey,19,Under Treatment
+L0620,F136,Buffalo,Layer,13,Under Treatment
+L0621,F177,Cow,Broiler,69,Healthy
+L0622,F127,Cow,Jersey,27,Healthy
+L0623,F172,Goat,Broiler,38,Under Treatment
+L0624,F182,Cow,Layer,4,Recovered
+L0625,F187,Sheep,HF,54,Healthy
+L0626,F109,Goat,Broiler,14,Under Treatment
+L0627,F139,Goat,HF,33,Healthy
+L0628,F143,Sheep,Jersey,29,Under Treatment
+L0629,F178,Goat,Layer,57,Recovered
+L0630,F138,Chicken,Jersey,71,Under Treatment
+L0631,F154,Sheep,Layer,36,Under Treatment
+L0632,F171,Cow,Local,39,Recovered
+L0633,F196,Chicken,Layer,69,Healthy
+L0634,F136,Cow,Local,68,Healthy
+L0635,F149,Goat,Jersey,67,Healthy
+L0636,F150,Buffalo,Local,32,Under Treatment
+L0637,F166,Sheep,Layer,46,Recovered
+L0638,F129,Goat,Broiler,32,Under Treatment
+L0639,F133,Chicken,Layer,3,Recovered
+L0640,F161,Sheep,Jersey,42,Healthy
+L0641,F182,Chicken,Local,44,Recovered
+L0642,F118,Cow,Layer,22,Recovered
+L0643,F166,Goat,Local,17,Recovered
+L0644,F100,Cow,Broiler,72,Recovered
+L0645,F116,Cow,Layer,28,Under Treatment
+L0646,F106,Cow,Local,42,Healthy
+L0647,F199,Chicken,Local,3,Healthy
+L0648,F192,Sheep,Local,30,Healthy
+L0649,F134,Goat,Broiler,60,Recovered
+L0650,F147,Chicken,Jersey,51,Recovered
+L0651,F139,Cow,Layer,56,Under Treatment
+L0652,F179,Buffalo,Local,28,Under Treatment
+L0653,F193,Goat,Broiler,72,Recovered
+L0654,F153,Chicken,Jersey,67,Under Treatment
+L0655,F171,Chicken,HF,47,Healthy
+L0656,F176,Goat,Jersey,68,Healthy
+L0657,F135,Chicken,Local,37,Healthy
+L0658,F115,Buffalo,Layer,33,Under Treatment
+L0659,F101,Cow,Layer,51,Under Treatment
+L0660,F140,Chicken,Local,57,Recovered
+L0661,F184,Cow,HF,49,Healthy
+L0662,F193,Goat,HF,31,Under Treatment
+L0663,F120,Sheep,Jersey,6,Recovered
+L0664,F158,Cow,Layer,28,Under Treatment
+L0665,F120,Chicken,HF,67,Recovered
+L0666,F149,Cow,HF,29,Under Treatment
+L0667,F141,Goat,Jersey,12,Recovered
+L0668,F138,Cow,Local,11,Healthy
+L0669,F141,Sheep,Local,10,Healthy
+L0670,F120,Buffalo,Jersey,23,Under Treatment
+L0671,F149,Sheep,HF,68,Under Treatment
+L0672,F123,Cow,Jersey,8,Healthy
+L0673,F177,Sheep,HF,48,Under Treatment
+L0674,F107,Cow,Jersey,14,Healthy
+L0675,F199,Goat,Local,14,Recovered
+L0676,F128,Cow,HF,61,Under Treatment
+L0677,F101,Cow,Broiler,63,Under Treatment
+L0678,F124,Buffalo,Broiler,44,Healthy
+L0679,F197,Goat,Broiler,8,Healthy
+L0680,F122,Cow,Local,65,Under Treatment
+L0681,F184,Goat,HF,57,Under Treatment
+L0682,F140,Cow,Broiler,69,Recovered
+L0683,F144,Buffalo,Layer,61,Healthy
+L0684,F156,Goat,Jersey,69,Healthy
+L0685,F111,Sheep,Broiler,67,Healthy
+L0686,F153,Buffalo,Layer,46,Under Treatment
+L0687,F146,Cow,HF,58,Under Treatment
+L0688,F132,Goat,Layer,21,Recovered
+L0689,F186,Sheep,Jersey,32,Recovered
+L0690,F134,Cow,HF,71,Under Treatment
+L0691,F189,Cow,Jersey,40,Healthy
+L0692,F175,Goat,Layer,52,Recovered
+L0693,F147,Cow,Jersey,28,Healthy
+L0694,F126,Buffalo,Broiler,40,Healthy
+L0695,F185,Sheep,HF,25,Healthy
+L0696,F114,Chicken,Broiler,11,Under Treatment
+L0697,F193,Goat,Broiler,28,Healthy
+L0698,F179,Sheep,Local,72,Healthy
+L0699,F151,Sheep,Jersey,19,Healthy
+L0700,F165,Cow,Local,44,Under Treatment
+L0701,F104,Chicken,Local,24,Recovered
+L0702,F132,Goat,Broiler,49,Under Treatment
+L0703,F150,Sheep,Layer,31,Under Treatment
+L0704,F196,Sheep,Layer,51,Under Treatment
+L0705,F189,Goat,Layer,15,Healthy
+L0706,F167,Buffalo,Jersey,60,Under Treatment
+L0707,F135,Buffalo,Layer,55,Recovered
+L0708,F165,Chicken,Local,2,Healthy
+L0709,F109,Goat,Broiler,8,Healthy
+L0710,F125,Goat,HF,9,Healthy
+L0711,F190,Buffalo,HF,11,Recovered
+L0712,F186,Sheep,Broiler,14,Healthy
+L0713,F141,Sheep,Local,57,Healthy
+L0714,F126,Chicken,Jersey,7,Healthy
+L0715,F159,Chicken,Jersey,31,Recovered
+L0716,F151,Cow,Jersey,59,Under Treatment
+L0717,F110,Sheep,Local,28,Recovered
+L0718,F152,Buffalo,Local,45,Healthy
+L0719,F179,Cow,HF,50,Under Treatment
+L0720,F120,Sheep,HF,13,Healthy
+L0721,F189,Cow,Jersey,67,Recovered
+L0722,F132,Chicken,HF,61,Healthy
+L0723,F167,Buffalo,Local,63,Healthy
+L0724,F138,Sheep,HF,33,Healthy
+L0725,F111,Goat,HF,52,Under Treatment
+L0726,F181,Chicken,Local,30,Healthy
+L0727,F121,Cow,Layer,33,Recovered
+L0728,F182,Buffalo,Layer,17,Under Treatment
+L0729,F177,Buffalo,Broiler,12,Under Treatment
+L0730,F180,Sheep,Broiler,27,Healthy
+L0731,F150,Cow,Layer,3,Under Treatment
+L0732,F168,Goat,Local,37,Healthy
+L0733,F147,Goat,HF,66,Recovered
+L0734,F180,Buffalo,Jersey,69,Under Treatment
+L0735,F127,Buffalo,Jersey,8,Recovered
+L0736,F138,Goat,Jersey,62,Recovered
+L0737,F119,Cow,Layer,32,Under Treatment
+L0738,F187,Goat,Layer,24,Healthy
+L0739,F187,Buffalo,Local,72,Recovered
+L0740,F164,Cow,Local,65,Healthy
+L0741,F103,Chicken,Local,35,Healthy
+L0742,F156,Sheep,HF,20,Under Treatment
+L0743,F147,Sheep,HF,10,Recovered
+L0744,F187,Chicken,Broiler,32,Recovered
+L0745,F160,Cow,Local,33,Healthy
+L0746,F147,Sheep,Layer,8,Under Treatment
+L0747,F195,Sheep,Broiler,30,Recovered
+L0748,F172,Sheep,HF,37,Under Treatment
+L0749,F135,Buffalo,Jersey,28,Recovered
+L0750,F188,Buffalo,Jersey,52,Under Treatment
+L0751,F185,Buffalo,HF,26,Healthy
+L0752,F164,Cow,Layer,38,Healthy
+L0753,F141,Buffalo,Jersey,44,Recovered
+L0754,F192,Chicken,Jersey,45,Under Treatment
+L0755,F132,Goat,Local,37,Under Treatment
+L0756,F113,Cow,Jersey,60,Under Treatment
+L0757,F145,Chicken,Layer,3,Healthy
+L0758,F182,Buffalo,Layer,30,Recovered
+L0759,F193,Buffalo,Broiler,23,Under Treatment
+L0760,F157,Sheep,Layer,51,Healthy
+L0761,F197,Buffalo,Broiler,52,Recovered
+L0762,F194,Sheep,Jersey,11,Recovered
+L0763,F147,Cow,Broiler,68,Under Treatment
+L0764,F166,Cow,Layer,21,Under Treatment
+L0765,F173,Buffalo,Local,51,Healthy
+L0766,F157,Cow,Jersey,67,Recovered
+L0767,F168,Goat,Broiler,56,Recovered
+L0768,F193,Cow,Layer,47,Recovered
+L0769,F100,Buffalo,Layer,66,Recovered
+L0770,F176,Sheep,Layer,25,Under Treatment
+L0771,F113,Cow,HF,33,Healthy
+L0772,F102,Sheep,Layer,41,Healthy
+L0773,F180,Sheep,HF,10,Recovered
+L0774,F147,Sheep,Local,8,Recovered
+L0775,F105,Chicken,Layer,13,Recovered
+L0776,F183,Buffalo,HF,69,Under Treatment
+L0777,F120,Cow,Jersey,24,Healthy
+L0778,F155,Cow,Broiler,65,Recovered
+L0779,F197,Goat,HF,43,Recovered
+L0780,F199,Buffalo,Jersey,15,Healthy
+L0781,F120,Cow,Local,72,Under Treatment
+L0782,F147,Goat,Jersey,43,Healthy
+L0783,F199,Goat,Local,26,Healthy
+L0784,F111,Buffalo,Jersey,52,Healthy
+L0785,F174,Sheep,Jersey,66,Under Treatment
+L0786,F185,Buffalo,Layer,11,Under Treatment
+L0787,F147,Sheep,Broiler,3,Healthy
+L0788,F179,Cow,Local,23,Under Treatment
+L0789,F173,Goat,Broiler,63,Recovered
+L0790,F139,Cow,Local,19,Recovered
+L0791,F154,Goat,Jersey,13,Recovered
+L0792,F149,Sheep,HF,63,Under Treatment
+L0793,F107,Chicken,Broiler,12,Recovered
+L0794,F154,Cow,HF,2,Recovered
+L0795,F185,Sheep,HF,20,Under Treatment
+L0796,F140,Sheep,Local,42,Under Treatment
+L0797,F186,Cow,Local,55,Under Treatment
+L0798,F100,Cow,Broiler,68,Under Treatment
+L0799,F157,Cow,Local,45,Under Treatment
+L0800,F118,Sheep,Jersey,5,Healthy
+L0801,F105,Cow,Broiler,8,Healthy
+L0802,F161,Buffalo,Jersey,25,Recovered
+L0803,F108,Chicken,Broiler,43,Recovered
+L0804,F111,Goat,Jersey,35,Under Treatment
+L0805,F179,Buffalo,HF,42,Recovered
+L0806,F136,Chicken,Local,63,Recovered
+L0807,F141,Cow,HF,16,Under Treatment
+L0808,F158,Buffalo,HF,12,Under Treatment
+L0809,F188,Sheep,Broiler,72,Under Treatment
+L0810,F122,Cow,Local,35,Under Treatment
+L0811,F150,Chicken,Broiler,33,Under Treatment
+L0812,F167,Sheep,Local,57,Under Treatment
+L0813,F104,Buffalo,HF,7,Healthy
+L0814,F135,Sheep,Broiler,65,Healthy
+L0815,F102,Chicken,Jersey,15,Healthy
+L0816,F163,Sheep,Broiler,70,Healthy
+L0817,F168,Cow,Jersey,35,Healthy
+L0818,F144,Sheep,Broiler,9,Recovered
+L0819,F177,Chicken,Local,46,Healthy
+L0820,F153,Goat,Broiler,33,Recovered
+L0821,F141,Chicken,Jersey,9,Under Treatment
+L0822,F155,Buffalo,HF,39,Healthy
+L0823,F139,Buffalo,Broiler,41,Healthy
+L0824,F111,Cow,Layer,53,Under Treatment
+L0825,F110,Sheep,Broiler,23,Under Treatment
+L0826,F154,Cow,Broiler,21,Under Treatment
+L0827,F160,Chicken,Layer,20,Recovered
+L0828,F160,Buffalo,Broiler,13,Recovered
+L0829,F184,Chicken,HF,22,Recovered
+L0830,F136,Sheep,Local,52,Under Treatment
+L0831,F146,Buffalo,Jersey,32,Healthy
+L0832,F118,Buffalo,HF,8,Recovered
+L0833,F125,Sheep,Jersey,32,Under Treatment
+L0834,F115,Sheep,Layer,10,Healthy
+L0835,F158,Goat,Broiler,39,Under Treatment
+L0836,F110,Chicken,Broiler,70,Under Treatment
+L0837,F157,Buffalo,Local,10,Healthy
+L0838,F149,Buffalo,Local,67,Healthy
+L0839,F137,Buffalo,Local,25,Under Treatment
+L0840,F143,Buffalo,Local,31,Under Treatment
+L0841,F181,Cow,Jersey,32,Under Treatment
+L0842,F183,Sheep,Local,40,Recovered
+L0843,F156,Goat,HF,49,Healthy
+L0844,F134,Cow,Jersey,29,Under Treatment
+L0845,F180,Goat,Broiler,24,Recovered
+L0846,F111,Goat,Jersey,36,Recovered
+L0847,F170,Sheep,Jersey,44,Healthy
+L0848,F146,Sheep,Local,59,Under Treatment
+L0849,F141,Goat,Local,5,Healthy
+L0850,F135,Cow,HF,29,Healthy
+L0851,F186,Buffalo,Layer,18,Healthy
+L0852,F155,Buffalo,HF,59,Under Treatment
+L0853,F143,Buffalo,Local,57,Under Treatment
+L0854,F144,Chicken,Local,41,Recovered
+L0855,F179,Goat,Jersey,6,Recovered
+L0856,F177,Cow,Local,71,Under Treatment
+L0857,F173,Sheep,Jersey,13,Under Treatment
+L0858,F134,Buffalo,Layer,58,Healthy
+L0859,F169,Goat,HF,70,Healthy
+L0860,F167,Chicken,Broiler,24,Healthy
+L0861,F100,Chicken,Layer,4,Under Treatment
+L0862,F173,Goat,Local,63,Healthy
+L0863,F122,Cow,Layer,46,Under Treatment
+L0864,F198,Cow,Local,65,Healthy
+L0865,F176,Buffalo,HF,32,Recovered
+L0866,F149,Sheep,Local,4,Healthy
+L0867,F108,Sheep,HF,24,Under Treatment
+L0868,F125,Cow,Broiler,47,Healthy
+L0869,F146,Goat,Broiler,66,Recovered
+L0870,F196,Cow,Broiler,26,Healthy
+L0871,F159,Cow,Jersey,23,Recovered
+L0872,F111,Goat,HF,8,Healthy
+L0873,F109,Sheep,Local,64,Healthy
+L0874,F121,Chicken,Broiler,48,Recovered
+L0875,F180,Cow,HF,56,Recovered
+L0876,F198,Cow,Broiler,17,Under Treatment
+L0877,F174,Buffalo,Layer,69,Under Treatment
+L0878,F121,Buffalo,HF,63,Healthy
+L0879,F193,Goat,Layer,51,Under Treatment
+L0880,F146,Cow,Broiler,71,Healthy
+L0881,F147,Sheep,Jersey,34,Recovered
+L0882,F105,Goat,Jersey,66,Under Treatment
+L0883,F169,Cow,Broiler,56,Under Treatment
+L0884,F169,Buffalo,Broiler,3,Healthy
+L0885,F178,Goat,Jersey,8,Recovered
+L0886,F174,Chicken,Layer,17,Under Treatment
+L0887,F134,Sheep,Layer,58,Under Treatment
+L0888,F133,Sheep,HF,71,Under Treatment
+L0889,F152,Goat,Jersey,60,Recovered
+L0890,F189,Sheep,Jersey,60,Under Treatment
+L0891,F169,Chicken,Layer,60,Recovered
+L0892,F135,Cow,Jersey,40,Recovered
+L0893,F138,Buffalo,Broiler,72,Recovered
+L0894,F149,Buffalo,Jersey,3,Under Treatment
+L0895,F143,Cow,Layer,13,Healthy
+L0896,F190,Goat,Layer,64,Recovered
+L0897,F162,Buffalo,Jersey,23,Healthy
+L0898,F171,Chicken,Jersey,27,Recovered
+L0899,F147,Chicken,Broiler,72,Recovered
+L0900,F143,Goat,Layer,46,Recovered
+L0901,F189,Buffalo,HF,72,Healthy
+L0902,F125,Sheep,HF,15,Under Treatment
+L0903,F194,Buffalo,Local,33,Recovered
+L0904,F158,Buffalo,Layer,51,Under Treatment
+L0905,F198,Chicken,HF,28,Healthy
+L0906,F128,Goat,Jersey,14,Healthy
+L0907,F136,Goat,Local,23,Recovered
+L0908,F137,Buffalo,Local,51,Healthy
+L0909,F193,Buffalo,Jersey,5,Healthy
+L0910,F103,Sheep,HF,3,Recovered
+L0911,F111,Buffalo,HF,5,Healthy
+L0912,F122,Chicken,Broiler,11,Under Treatment
+L0913,F157,Goat,Broiler,17,Under Treatment
+L0914,F194,Chicken,Broiler,8,Under Treatment
+L0915,F164,Chicken,Local,62,Recovered
+L0916,F197,Chicken,Jersey,5,Under Treatment
+L0917,F169,Buffalo,Layer,22,Recovered
+L0918,F180,Goat,Broiler,25,Under Treatment
+L0919,F176,Chicken,HF,45,Healthy
+L0920,F123,Sheep,Jersey,24,Recovered
+L0921,F196,Buffalo,Layer,38,Under Treatment
+L0922,F149,Cow,HF,56,Healthy
+L0923,F162,Buffalo,Jersey,5,Under Treatment
+L0924,F188,Sheep,HF,56,Recovered
+L0925,F165,Goat,Layer,52,Healthy
+L0926,F197,Buffalo,HF,42,Healthy
+L0927,F150,Chicken,Local,52,Recovered
+L0928,F136,Goat,Local,14,Healthy
+L0929,F130,Chicken,Broiler,57,Healthy
+L0930,F172,Chicken,Broiler,66,Under Treatment
+L0931,F103,Chicken,HF,11,Recovered
+L0932,F132,Buffalo,Broiler,70,Under Treatment
+L0933,F184,Buffalo,Layer,54,Under Treatment
+L0934,F197,Buffalo,HF,72,Recovered
+L0935,F151,Sheep,Jersey,60,Under Treatment
+L0936,F128,Chicken,HF,52,Under Treatment
+L0937,F197,Cow,HF,60,Healthy
+L0938,F172,Buffalo,HF,52,Recovered
+L0939,F157,Sheep,Broiler,34,Healthy
+L0940,F128,Buffalo,Jersey,38,Healthy
+L0941,F127,Buffalo,HF,71,Under Treatment
+L0942,F185,Chicken,HF,63,Recovered
+L0943,F175,Sheep,Layer,61,Recovered
+L0944,F112,Chicken,Local,53,Healthy
+L0945,F190,Cow,Layer,14,Healthy
+L0946,F100,Sheep,Broiler,63,Healthy
+L0947,F175,Cow,Layer,10,Recovered
+L0948,F125,Buffalo,Layer,57,Under Treatment
+L0949,F108,Goat,Broiler,6,Healthy
+L0950,F141,Goat,Layer,4,Under Treatment
+L0951,F124,Chicken,Local,62,Recovered
+L0952,F114,Chicken,Broiler,55,Under Treatment
+L0953,F115,Buffalo,Layer,5,Under Treatment
+L0954,F154,Sheep,HF,66,Healthy
+L0955,F151,Goat,HF,31,Recovered
+L0956,F126,Chicken,Jersey,24,Under Treatment
+L0957,F180,Chicken,Layer,9,Recovered
+L0958,F168,Sheep,HF,62,Healthy
+L0959,F118,Sheep,Broiler,43,Recovered
+L0960,F168,Sheep,Local,6,Recovered
+L0961,F139,Cow,Jersey,31,Recovered
+L0962,F135,Chicken,Local,44,Healthy
+L0963,F106,Sheep,Local,59,Under Treatment
+L0964,F199,Sheep,Layer,21,Healthy
+L0965,F126,Chicken,Jersey,43,Healthy
+L0966,F131,Chicken,Layer,7,Under Treatment
+L0967,F171,Chicken,Layer,46,Healthy
+L0968,F150,Chicken,Layer,27,Recovered
+L0969,F135,Sheep,Broiler,40,Under Treatment
+L0970,F199,Buffalo,Layer,9,Recovered
+L0971,F185,Sheep,Broiler,50,Healthy
+L0972,F109,Goat,Local,28,Under Treatment
+L0973,F182,Cow,HF,4,Healthy
+L0974,F175,Chicken,HF,36,Recovered
+L0975,F143,Cow,Jersey,50,Under Treatment
+L0976,F157,Buffalo,Jersey,37,Under Treatment
+L0977,F109,Cow,Broiler,30,Healthy
+L0978,F143,Sheep,Jersey,4,Under Treatment
+L0979,F135,Buffalo,Broiler,57,Healthy
+L0980,F172,Chicken,Broiler,49,Healthy
+L0981,F114,Buffalo,Jersey,14,Under Treatment
+L0982,F158,Chicken,HF,44,Healthy
+L0983,F103,Cow,Local,14,Recovered
+L0984,F133,Sheep,HF,25,Recovered
+L0985,F116,Chicken,Layer,29,Healthy
+L0986,F177,Chicken,Layer,4,Recovered
+L0987,F135,Goat,Layer,13,Healthy
+L0988,F115,Cow,Jersey,47,Healthy
+L0989,F184,Buffalo,Layer,26,Healthy
+L0990,F117,Chicken,Jersey,65,Healthy
+L0991,F196,Buffalo,Broiler,15,Under Treatment
+L0992,F124,Cow,HF,48,Under Treatment
+L0993,F179,Buffalo,HF,69,Recovered
+L0994,F121,Chicken,Local,50,Healthy
+L0995,F176,Cow,Jersey,68,Recovered
+L0996,F119,Sheep,Broiler,16,Recovered
+L0997,F136,Chicken,Local,45,Healthy
+L0998,F157,Buffalo,Broiler,9,Healthy
+L0999,F124,Buffalo,Jersey,62,Healthy
+L1000,F128,Chicken,Jersey,12,Healthy
